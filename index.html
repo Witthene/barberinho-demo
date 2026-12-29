@@ -44,7 +44,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:80px}
 .menu{display:none;background:none;border:0;color:var(--txt);font-size:28px;cursor:pointer}
 .btn{background:var(--verde);color:#fff;padding:13px 28px;border-radius:40px;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;transition:.3s;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--verde2);cursor:pointer}
 .btn:hover{background:var(--verde2);transform:translateY(-3px);box-shadow:0 10px 30px rgba(107,122,58,.3)}
-.btn.out{background:transparent}
+.btn.out{background:transparent}.btn.fidel{background:#c9a227;border-color:#e0bb3c;color:#111;box-shadow:0 0 0 0 rgba(201,162,39,.6);animation:pulsa 2.2s infinite}.btn.fidel:hover{background:#e0bb3c}.btn.fidel .novo{position:absolute;top:-1px;right:14px;background:#111;color:#e0bb3c;font-size:9px;letter-spacing:1px;padding:2px 7px;border-radius:0 0 6px 6px}.btn.fidel{overflow:visible}@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(201,162,39,.55)}70%{box-shadow:0 0 0 14px rgba(201,162,39,0)}100%{box-shadow:0 0 0 0 rgba(201,162,39,0)}}
 .btn.out:hover{background:var(--verde)}
 
 /* hero */
@@ -355,7 +355,7 @@ svg.ic *{stroke-dasharray:120;stroke-dashoffset:0}
 <h1 class="reveal">Seu visual em dia, <em>todo dia.</em></h1>
 <p class="reveal">Para homens que não aceitam o básico. Atendimento exclusivo, ambiente climatizado e planos de assinatura para você nunca mais andar com o cabelo por fazer.</p>
 <div class="acoes reveal"><a href="#" class="btn app"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check ic" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg> Agendar pelo app</a><a href="#" class="btn out zap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle ic" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Falar no WhatsApp</a></div>
-<a href="#" class="promo reveal app"><span class="promo-tag">Primeira vez?</span><span class="promo-txt">Primeiro corte de seg a qua por <b>R$ 24,99</b></span><svg class="promo-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="https://muse.ai/s/cartao-fidelidade-barbeirinho-nxq6xqxnsxa8v6xr/y1y4GhVVC-z0KLfIPDmPlgYJwSVbY_KTKMLpioll2yE" target="_blank" rel="noopener" class="promo reveal fidel"><span class="promo-tag">Novo</span><span class="promo-txt">Cartão fidelidade: <b>3 selos</b> = 1 prêmio</span><svg class="promo-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#" class="promo reveal app" style="margin-top:12px"><span class="promo-tag">Primeira vez?</span><span class="promo-txt">Primeiro corte de seg a qua por <b>R$ 24,99</b></span><svg class="promo-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <div class="status st-hero reveal"></div>
 <div class="stats reveal">
 <div><b>5.0</b><small>Nota dos clientes</small></div>
@@ -381,7 +381,7 @@ svg.ic *{stroke-dasharray:120;stroke-dashoffset:0}
 <h2 class="titulo">Desde 2023 elevando o <em>padrão.</em></h2>
 <div class="linha"></div>
 <p class="sub">O Barbeirinho surgiu em 2023 da vontade de mudar a realidade do atendimento em barbearia na nossa região, com qualidade e atendimento exclusivo. Enquanto você espera, tem cafezinho, balinhas e bolachas pra deixar tudo mais agradável.</p>
-<div class="check"><div>Ambiente climatizado</div><div>Bebidas</div><div>TV</div><div>Wi-fi liberado</div><div>Atende crianças</div><div>Encaixe sem horário marcado</div></div>
+<div class="check"><div>Ambiente climatizado</div><div>Bebidas</div><div>TV</div><div>Wi-fi liberado · senha <b>barbeirinhoclub</b></div><div>Atende crianças</div><div>Encaixe sem horário marcado</div></div>
 <blockquote>"Para homens que não aceitam o básico."<small style="display:block;font-size:14px;font-style:normal;color:var(--cinza);margin-top:8px">Adriano Luiz, fundador</small></blockquote>
 </div>
 </div></section>
@@ -570,7 +570,7 @@ svg.ic *{stroke-dasharray:120;stroke-dashoffset:0}
 <section class="cta"><div class="wrap reveal">
 <span class="tag">Seja muito bem-vindo</span>
 <h2 class="titulo">É uma honra ter você <em>com a gente.</em></h2>
-<div class="acoes"><a href="#" class="btn app"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone ic" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg> Abrir o aplicativo</a><a href="#" class="btn out zap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle ic" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Chamar no WhatsApp</a></div>
+<div class="acoes"><a href="#" class="btn app"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone ic" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg> Abrir o aplicativo</a><a href="#" class="btn out zap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle ic" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Chamar no WhatsApp</a><a href="https://muse.ai/s/cartao-fidelidade-barbeirinho-nxq6xqxnsxa8v6xr/y1y4GhVVC-z0KLfIPDmPlgYJwSVbY_KTKMLpioll2yE" target="_blank" rel="noopener" class="btn out"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ticket ic" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg> Cartão fidelidade</a></div>
 </div></section>
 
 <footer><div class="wrap">
@@ -640,7 +640,7 @@ var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnec
 fetch('data/site.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
 var $=function(s){return document.querySelectorAll(s)},esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 if(d.funcionamento){window.stFixo=d.funcionamento;if(window.updStatus)window.updStatus()}
-if(d.promo){$('.promo').forEach(function(a){a.style.display=d.promo.ativa?'':'none';a.querySelector('.promo-txt').innerHTML='Primeiro corte de '+esc(d.promo.dias)+' por <b>'+esc(d.promo.preco)+'</b>'})}
+if(d.fidelidade){$('.promo.fidel').forEach(function(a){a.style.display=d.fidelidade.ativa?'':'none'})}if(d.promo){$('.promo:not(.fidel)').forEach(function(a){a.style.display=d.promo.ativa?'':'none';a.querySelector('.promo-txt').innerHTML='Primeiro corte de '+esc(d.promo.dias)+' por <b>'+esc(d.promo.preco)+'</b>'})}
 (d.topo||[]).forEach(function(f,i){var b=$('.hero .bg')[i];if(b&&f)b.style.backgroundImage='url("'+f+'")'});
 (d.destaques||[]).forEach(function(s,i){var c=$('.serv')[i];if(!c)return;if(s.foto)c.querySelector('img').src=s.foto;c.querySelector('h3').textContent=s.nome;c.querySelector('p').textContent=s.preco+' · '+s.tempo});
 if(d.tabela&&d.tabela.length){var tot=0;d.tabela.forEach(function(g){tot+=g.itens.length+1});var cols=['','',''],c=0,acc=0;d.tabela.forEach(function(g){if(acc>=tot/3*(c+1)-1&&c<2)c++;cols[c]+='<h4>'+esc(g.grupo)+'</h4>'+g.itens.map(function(x){return'<p><span>'+esc(x.nome)+' <small>'+esc(x.tempo)+'</small></span><b>'+esc(x.preco)+'</b></p>'}).join('');acc+=g.itens.length+1});var tb=document.querySelector('.tabela');if(tb)tb.innerHTML=cols.filter(Boolean).map(function(h){return'<div>'+h+'</div>'}).join('')}

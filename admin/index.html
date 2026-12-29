@@ -202,6 +202,7 @@ function desenha() {
   h += bloco('badge-percent', 'Promoção', 'Primeiro corte com preço especial', `
     <div class="chave"><b>Mostrar no site</b><input type="checkbox" data-k="promo.ativa" ${D.promo.ativa ? 'checked' : ''}></div>
     <div class="linha"><div>${campo('Preço', 'promo.preco', D.promo.preco)}</div><div>${campo('Dias', 'promo.dias', D.promo.dias)}</div></div>`);
+    h += bloco('ticket', 'Cartão fidelidade', 'Faixa de novidade no topo do site', `<div class="chave"><b>Mostrar no site</b><input type="checkbox" data-k="fidelidade.ativa" ${(D.fidelidade||{}).ativa!==false ? 'checked' : ''}></div>`);
   h += bloco('list', 'Preços', 'Tabela completa de serviços', D.tabela.map((g, gi) => `<div class="item">${campo('Categoria', `tabela.${gi}.grupo`, g.grupo)}
     ${g.itens.map((s, si) => `<div class="svc"><input data-k="tabela.${gi}.itens.${si}.nome" value="${esc(s.nome)}" placeholder="Serviço"><input data-k="tabela.${gi}.itens.${si}.tempo" value="${esc(s.tempo)}" placeholder="Duração"><input data-k="tabela.${gi}.itens.${si}.preco" value="${esc(s.preco)}" placeholder="Preço"><button class="x" data-rm="${gi}.${si}" title="Remover">×</button></div>`).join('')}
     <div class="acoes"><button class="btn out" data-add="${gi}">+ Adicionar serviço</button></div></div>`).join(''));
